@@ -1,0 +1,6 @@
+{
+  "name": "DataMind AI – Intelligent Data Analytics Advisor",
+  "description": "Upload CSV or Excel datasets for automated data profiling, quality checks, dynamic AI-powered machine learning algorithm recommendations, statistical guidance, and business insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
